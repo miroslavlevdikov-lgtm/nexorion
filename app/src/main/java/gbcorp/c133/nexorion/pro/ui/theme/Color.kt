@@ -2,21 +2,23 @@ package gbcorp.c133.nexorion.pro.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Brand Colors — Dark Corporate Palette
-val NavyPrimary = Color(0xFF1E3A5F)
-val GoldAccent = Color(0xFFD4AF37)
-val DarkNavyBg = Color(0xFF0A0E27)
-val DarkSurface = Color(0xFF141B3D)
-val TextWhite = Color(0xFFFFFFFF)
-val TextLight = Color(0xFFE8E8E8)
-val TextMuted = Color(0xFFA8A8A8)
-val NavyDivider = Color(0xFF2A3560)
+// Brand Colors — Slate Navy & Violet Palette
+val SlateNavyBg = Color(0xFF252638)
+val SlateSurface = Color(0xFF2E3048)
+val VioletPrimary = Color(0xFF9B72E8)
+val SlateDeep = Color(0xFF1A1B2B)
+val VioletAccent = Color(0xFFB694F0)
+val TextSlateLight = Color(0xFFE4E1F5)
+val TextSlateMuted = Color(0xFF8E8CAA)
+val SlateDivider = Color(0xFF3A3C58)
+val SlateSurfaceVariant = Color(0xFF323450)
 
 // Light Theme Variants
-val NavyPrimaryLight = Color(0xFF2A5A8F)
-val GoldAccentLight = Color(0xFFBF9B30)
-val LightBg = Color(0xFFF0F2F5)
-val LightSurfaceColor = Color(0xFFFFFFFF)
-val TextDark = Color(0xFF1C1B1F)
-val TextMutedLight = Color(0xFF6B6B6B)
-val DividerLight = Color(0xFFD0D5E0)
+val VioletPrimaryLight = Color(0xFF6B47C8)
+val VioletAccentLight = Color(0xFF7E55D4)
+val LightBgLavender = Color(0xFFF3F0FB)
+val LightSurfaceWhite = Color(0xFFFFFFFF)
+val TextDeepSlate = Color(0xFF1C1B2E)
+val TextMutedViolet = Color(0xFF6B6888)
+val DividerLavender = Color(0xFFCEC8EA)
+val LightSurfaceVariant = Color(0xFFEAE5F8)

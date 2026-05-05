@@ -5,10 +5,11 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -16,8 +17,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import gbcorp.c133.nexorion.pro.R
 import gbcorp.c133.nexorion.pro.data.entity.NXORBookingEntity
-import gbcorp.c133.nexorion.pro.ui.theme.DarkNavyBg
-import gbcorp.c133.nexorion.pro.ui.theme.GoldAccent
 
 @Composable
 fun CheckoutDialog(
@@ -27,32 +26,46 @@ fun CheckoutDialog(
     AlertDialog(
         onDismissRequest = onConfirm,
         confirmButton = {
-            Button(
+            FilledTonalButton(
                 onClick = onConfirm,
-                colors = ButtonDefaults.buttonColors(containerColor = GoldAccent),
+                colors = ButtonDefaults.filledTonalButtonColors(
+                    containerColor = MaterialTheme.colorScheme.primary,
+                    contentColor = MaterialTheme.colorScheme.onPrimary,
+                ),
                 shape = RoundedCornerShape(12.dp),
             ) {
                 Text(
                     text = stringResource(R.string.checkout_dialog_view_bookings),
-                    color = DarkNavyBg,
                     fontWeight = FontWeight.Bold,
+                )
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onConfirm) {
+                Text(
+                    text = "Dismiss",
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
         },
         title = {
             Text(
                 text = stringResource(R.string.checkout_dialog_title),
-                fontWeight = FontWeight.Bold,
+                fontWeight = FontWeight.ExtraBold,
+                color = MaterialTheme.colorScheme.onSurface,
             )
         },
         text = {
             Column {
-                Text(text = stringResource(R.string.checkout_dialog_message))
-                Spacer(modifier = Modifier.height(8.dp))
+                Text(
+                    text = stringResource(R.string.checkout_dialog_message),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(modifier = Modifier.height(10.dp))
                 Text(
                     text = stringResource(R.string.booking_number, booking.bookingNumber),
-                    fontWeight = FontWeight.SemiBold,
-                    color = GoldAccent,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.primary,
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
@@ -61,10 +74,11 @@ fun CheckoutDialog(
                         booking.customerFirstName,
                         booking.customerLastName,
                     ),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
         },
-        containerColor = MaterialTheme.colorScheme.surface,
-        shape = RoundedCornerShape(12.dp),
+        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+        shape = RoundedCornerShape(20.dp),
     )
 }

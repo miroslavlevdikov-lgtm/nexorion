@@ -1,6 +1,5 @@
 package gbcorp.c133.nexorion.pro.data.model
 
-import androidx.annotation.DrawableRes
 import java.time.LocalTime
 
 data class ServiceModel(
@@ -10,5 +9,5 @@ data class ServiceModel(
     val category: String = "",
     val price: Double,
     val availableTime: List<LocalTime>? = null,
-    @field:DrawableRes val imageRes: Int,
+    val imageUrl: String,
 )

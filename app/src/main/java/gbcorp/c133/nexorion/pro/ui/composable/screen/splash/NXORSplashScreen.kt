@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -33,9 +34,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import gbcorp.c133.nexorion.pro.R
-import gbcorp.c133.nexorion.pro.ui.theme.DarkNavyBg
-import gbcorp.c133.nexorion.pro.ui.theme.GoldAccent
-import gbcorp.c133.nexorion.pro.ui.theme.NavyPrimary
 import gbcorp.c133.nexorion.pro.ui.viewmodel.NXORSplashVM
 import org.koin.androidx.compose.koinViewModel
 
@@ -78,14 +76,14 @@ fun SplashScreenContent(
         launch {
             alpha.animateTo(
                 targetValue = 1f,
-                animationSpec = tween(durationMillis = 1500),
+                animationSpec = tween(durationMillis = 1000),
             )
         }
         launch {
             scale.animateTo(
                 targetValue = 1f,
                 animationSpec = tween(
-                    durationMillis = 1500,
+                    durationMillis = 1000,
                     easing = FastOutSlowInEasing,
                 ),
             )
@@ -97,7 +95,10 @@ fun SplashScreenContent(
             .fillMaxSize()
             .background(
                 brush = Brush.verticalGradient(
-                    colors = listOf(DarkNavyBg, NavyPrimary),
+                    colors = listOf(
+                        MaterialTheme.colorScheme.background,
+                        MaterialTheme.colorScheme.primaryContainer,
+                    ),
                 ),
             ),
         contentAlignment = Alignment.Center,
@@ -105,24 +106,43 @@ fun SplashScreenContent(
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Image(
-                painter = painterResource(id = R.drawable.icon),
-                contentDescription = stringResource(R.string.app_name),
+            Box(
                 modifier = Modifier
-                    .size(128.dp)
+                    .size(150.dp)
                     .graphicsLayer {
                         this.alpha = alpha.value
                         scaleX = scale.value
                         scaleY = scale.value
                     }
-                    .clip(RoundedCornerShape(24.dp)),
-            )
-            Spacer(modifier = Modifier.height(24.dp))
+                    .background(
+                        MaterialTheme.colorScheme.primaryContainer,
+                        shape = RoundedCornerShape(32.dp),
+                    ),
+                contentAlignment = Alignment.Center,
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.icon_app),
+                    contentDescription = stringResource(R.string.app_name),
+                    modifier = Modifier
+                        .size(110.dp)
+                        .clip(RoundedCornerShape(24.dp)),
+                )
+            }
+            Spacer(modifier = Modifier.height(28.dp))
             Text(
                 text = stringResource(R.string.app_name),
-                color = GoldAccent,
-                fontSize = 28.sp,
-                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.primary,
+                fontSize = 34.sp,
+                fontWeight = FontWeight.ExtraBold,
+                letterSpacing = 1.5.sp,
+                modifier = Modifier.graphicsLayer { this.alpha = alpha.value },
+            )
+            Spacer(modifier = Modifier.height(6.dp))
+            Text(
+                text = "Enterprise Technology Consulting",
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                fontSize = 13.sp,
+                letterSpacing = 1.sp,
                 modifier = Modifier.graphicsLayer { this.alpha = alpha.value },
             )
         }

@@ -6,71 +6,67 @@
     <string name="price_per_hour">£%1$.2f / per hour</string>
 
     <!-- top bar titles -->
-    <string name="top_bar_home_title">Orion Tec Consult</string>
-    <string name="top_bar_bookings_title">My Bookings</string>
-    <string name="top_bar_checkout_title">Book Consultation</string>
-    <string name="top_bar_settings_title">Settings</string>
-    <string name="top_bar_service_details_title">Service Details</string>
-    <string name="top_bar_article_title">Article</string>
+    <string name="top_bar_home_title">NexOrion</string>
+    <string name="top_bar_bookings_title">My Sessions</string>
+    <string name="top_bar_checkout_title">Book a Session</string>
+    <string name="top_bar_settings_title">App Settings</string>
+    <string name="top_bar_service_details_title">Service Overview</string>
+    <string name="top_bar_article_title">Read Article</string>
 
     <!-- bottom bar navigation item titles -->
-    <string name="bottom_bar_nav_item_home_title">Home</string>
-    <string name="bottom_bar_nav_item_bookings_title">Bookings</string>
+    <string name="bottom_bar_nav_item_home_title">Discover</string>
+    <string name="bottom_bar_nav_item_bookings_title">Sessions</string>
     <string name="bottom_bar_nav_item_settings_title">Settings</string>
 
-    <!-- onboarding screen -->
-    <string name="page_1_title">Digital Transformation</string>
-    <string name="page_2_title">Cybersecurity &amp; Compliance</string>
-    <string name="page_3_title">Cloud &amp; Optimization</string>
-    <string name="page_1_description">We help businesses modernize their IT infrastructure and embrace cutting-edge technology solutions</string>
-    <string name="page_2_description">Protect your digital assets with our comprehensive security audits and compliance frameworks</string>
-    <string name="page_3_description">Accelerate your growth with scalable cloud solutions and optimized business processes</string>
+    <!-- onboarding screen — 3 pages -->
+    <string name="page_1_title">Cloud-Native by Design</string>
+    <string name="page_2_title">Accelerate Digital Delivery</string>
+    <string name="page_3_title">Built-In Cyber Resilience</string>
+    <string name="page_1_description">We design scalable cloud infrastructure that grows with your organisation — secure, observable, and cost-efficient from day one</string>
+    <string name="page_2_description">Our technology roadmaps compress transformation timelines, aligning engineering velocity with your strategic business goals</string>
+    <string name="page_3_description">Security embedded at every layer — from identity and network segmentation to application pipelines and compliance automation</string>
     <string name="next_button_title">Next</string>
     <string name="start_button_title">Get Started</string>
     <string name="skip_button_title">Skip</string>
 
     <!-- home screen -->
-    <string name="services_state_empty_primary_text">No services available at the moment</string>
-    <string name="button_view_details_text">View Details</string>
+    <string name="services_state_empty_primary_text">No services available right now</string>
+    <string name="button_view_details_text">View Service</string>
     <string name="home_section_services">Our Services</string>
-    <string name="home_section_insights">Tech Insights</string>
+    <string name="home_section_insights">Industry Insights</string>
 
     <!-- service details -->
     <string name="service_image_description">Service</string>
-    <string name="button_book_consultation_text">Book a Consultation</string>
-    <string name="service_details_state_empty_primary_text">No information available about this service</string>
+    <string name="button_book_consultation_text">BOOK THIS SERVICE</string>
+    <string name="service_details_state_empty_primary_text">No details available for this service</string>
     <string name="service_details_related">Related Services</string>
 
     <!-- checkout screen -->
     <string name="checkout_text_field_first_name">First Name</string>
     <string name="checkout_text_field_last_name">Last Name</string>
-    <string name="checkout_text_field_email">Email Address</string>
-    <string name="button_confirm_booking_text">Confirm Booking</string>
-    <string name="checkout_service_summary">Service Summary</string>
-    <string name="checkout_description">Complete the form below to book your consultation</string>
+    <string name="checkout_text_field_email">Business Email</string>
+    <string name="button_confirm_booking_text">CONFIRM BOOKING</string>
+    <string name="checkout_service_summary">Booking Summary</string>
+    <string name="checkout_description">Fill in your details to confirm your consulting session</string>
 
     <!-- bookings screen -->
-    <string name="bookings_state_empty_primary_text">You have no bookings yet</string>
-    <string name="booking_number">Booking #%1$s</string>
-    <string name="booking_customer">Customer: %1$s %2$s</string>
+    <string name="bookings_state_empty_primary_text">No sessions booked yet</string>
+    <string name="booking_number">Session #%1$s</string>
+    <string name="booking_customer">Client: %1$s %2$s</string>
     <string name="booking_status_confirmed">Confirmed</string>
 
     <!-- cancel booking dialog -->
-    <string name="cancel_booking_dialog_title">Cancel Booking</string>
-    <string name="clear_card_dialog_text">Are you sure you want to cancel this consultation booking?</string>
+    <string name="cancel_booking_dialog_title">Cancel Session</string>
+    <string name="clear_card_dialog_text">Are you sure you want to cancel this scheduled session?</string>
 
     <!-- settings screen -->
-    <string name="settings_screen_company_label">Company</string>
     <string name="settings_screen_version_label">Version</string>
-    <string name="settings_screen_customer_support_label">Customer Support</string>
     <string name="settings_screen_about_label">About</string>
-    <string name="company_name">ORION TEC SERVICES LTD</string>
     <string name="app_version">1.0.0</string>
-    <string name="customer_support_link">http://oriionteecservvices.uk</string>
-    <string name="settings_about_text">Orion Tec Consult is a premier IT consulting platform providing enterprise-grade technology solutions. From digital transformation to cybersecurity, we empower businesses to thrive in the digital age.</string>
+    <string name="settings_about_text">NexOrion connects organisations with specialist technology consultants across cloud infrastructure, digital transformation, cyber resilience, and data strategy.</string>
 
     <!-- checkout dialog -->
-    <string name="checkout_dialog_title">Booking Confirmed</string>
-    <string name="checkout_dialog_message">Your consultation has been booked successfully!</string>
-    <string name="checkout_dialog_view_bookings">View Bookings</string>
+    <string name="checkout_dialog_title">Session Confirmed</string>
+    <string name="checkout_dialog_message">Your consulting session has been booked successfully!</string>
+    <string name="checkout_dialog_view_bookings">View My Sessions</string>
 </resources>
